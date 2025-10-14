@@ -1,0 +1,9 @@
+C:\Users\Automation\GIT\TCP_ClientServer_Lib_VS2023\SocketAsync\bin\Release\SocketAsync.dll
+C:\Users\Automation\GIT\TCP_ClientServer_Lib_VS2023\SocketAsync\bin\Release\SocketAsync.pdb
+C:\Users\Automation\GIT\TCP_ClientServer_Lib_VS2023\SocketAsync\obj\Release\SocketAsync.csproj.AssemblyReference.cache
+C:\Users\Automation\GIT\TCP_ClientServer_Lib_VS2023\SocketAsync\obj\Release\SocketAsync.csproj.CoreCompileInputs.cache
+C:\Users\Automation\GIT\TCP_ClientServer_Lib_VS2023\SocketAsync\obj\Release\SocketAsync.dll
+C:\Users\Automation\GIT\TCP_ClientServer_Lib_VS2023\SocketAsync\obj\Release\SocketAsync.pdb
+C:\Users\Automation\GIT\TCP_ClientServer_Lib_VS2023\SocketAsync\bin\Release\PCSC.dll
+C:\Users\Automation\GIT\TCP_ClientServer_Lib_VS2023\SocketAsync\bin\Release\PCSC.pdb
+C:\Users\Automation\GIT\TCP_ClientServer_Lib_VS2023\SocketAsync\obj\Release\SocketAs.89A1C1E0.Up2Date
